@@ -64,7 +64,8 @@
         "lightningcss-linux-x64-gnu": "^1.33.0"
     },
     "overrides": {
-        "vite": "npm:@voidzero-dev/vite-plus-core@1.2.0"
+        "vite": "npm:@voidzero-dev/vite-plus-core@1.2.0",
+        "laravel/framework": "13.44.1"
     },
     "devEngines": {
         "packageManager": {
