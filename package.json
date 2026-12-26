@@ -64,7 +64,11 @@
         "lightningcss-linux-x64-gnu": "^1.33.0"
     },
     "overrides": {
-        "vite": "npm:@voidzero-dev/vite-plus-core@1.2.0"
+        "vite": "npm:@voidzero-dev/vite-plus-core@1.2.0",
+        "symfony/routing": "8.1.11",
+        "phpunit/phpunit": "13.4.4",
+        "nesbot/carbon": "3.15.2",
+        "symfony/http-kernel": "8.1.11"
     },
     "devEngines": {
         "packageManager": {
